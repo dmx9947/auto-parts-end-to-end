@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS service_inspection (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  make VARCHAR(80) NOT NULL,
+  model VARCHAR(80) NOT NULL,
+  year SMALLINT NOT NULL,
+  age_years INT NOT NULL,
+  mileage_km INT NOT NULL,
+  note_text TEXT,
+  squeal TINYINT NOT NULL DEFAULT 0,
+  vibration TINYINT NOT NULL DEFAULT 0,
+  pull TINYINT NOT NULL DEFAULT 0,
+  needs_brake_pred TINYINT NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
