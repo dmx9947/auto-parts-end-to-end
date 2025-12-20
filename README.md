@@ -1,15 +1,70 @@
 # Auto Parts End-to-End Database + ML App (Project Part 4)
 
-This repo is my final “end-to-end” solution for the Database Systems project.
+This repository contains my final end-to-end solution for the Database Systems course project.
 
-The idea is simple:
-- Store structured data in a MySQL (OLTP/ODS) database.
-- Collect an unstructured service note (free text).
-- Use a small machine learning model to predict if brake service is needed.
-- Use SQL queries to recommend brake parts and show inventory.
-- Optionally save the inspection and create an order.
+The goal of this project is to connect database design, SQL queries, and a simple machine learning model into one working workflow.
 
-## What is in this repo
+The system supports:
+- Storing structured data in a MySQL OLTP / ODS database
+- Collecting an unstructured service note (free text)
+- Using a machine learning model to predict whether brake service is needed
+- Using SQL queries to recommend brake parts and check inventory
+- Optionally saving inspections and creating orders
+
+---
+
+## Work from Earlier Parts
+
+### Part 2 – Logical Database Design
+
+In Part 2, I designed the main ER / EER model and business rules for the auto parts domain.
+
+The logical schema includes entities such as:
+- part
+- brand
+- category
+- vehicle
+- supplier
+- inventory
+- order_header
+- order_item
+
+The relationships were normalized and refined before physical implementation.
+
+---
+
+### Part 3 – Physical Database Implementation
+
+In Part 3, I implemented the physical MySQL database based on the Part 2 logical design.
+
+This includes:
+- Table creation with primary keys and foreign keys
+- Constraints and indexes
+- Sample test data for validation
+- SQL views for reporting and application queries
+
+A key view created in Part 3 is:
+- `v_catalog`, which aggregates part, brand, category, price, and stock information
+
+---
+
+## Part 4 – End-to-End Application
+
+In Part 4, I built a working end-to-end program that connects:
+- The MySQL database
+- SQL queries and views
+- A machine learning model
+- A command-line application workflow
+
+The application allows a user to input vehicle information and a service note, then receive database-driven and ML-driven results.
+
+---
+
+## Repository Structure
+
+---
+
+## What is in this report
 
 - `src/`
   - `app_cli.py` : main CLI workflow
