@@ -17,7 +17,7 @@ The system supports:
 
 ### Part 2 – Logical Database Design
 
-In Part 2, I designed the main ER / EER model and business rules for the auto parts domain.
+In Part 2, I designed the ER / EER model and defined the business rules for the auto parts domain.
 
 The logical schema includes entities such as:
 - part
@@ -29,7 +29,7 @@ The logical schema includes entities such as:
 - order_header
 - order_item
 
-The relationships were normalized and refined before physical implementation.
+The relationships were normalized and refined to reduce redundancy and improve data consistency before physical implementation.
 
 ---
 
@@ -183,4 +183,13 @@ What it does:
 5) Saves the inspection (optional)
 6) Creates an order (optional)
 
+---
+
+### Relevant SQL files
+- `Auto_part_Tai_p2.sql`  
+  Contains the schema definitions, table structures, relationships, and views from Part 2 and Part 3.
+- `sql/service_inspection.sql`  
+  Adds the inspection table used by the Part 4 end-to-end application.
+
+These SQL files allow the database to be recreated before running the Part 4 application.
 
